@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Expresso Vó Cila</title>
+<meta name="claude:search" content="Página de cafeteria com a seção de destaque do expresso. Uma xícara desenhada recebe a dose de expresso com crema em animação, ao lado do texto sobre o café especial e um botão de pedido. Tons de marrom café, creme e vinho, com informações de visita e contato.">
+<script src="https://cdn.tailwindcss.com/3.4.16"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Kaushan+Script&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f3e9dc,#1c120c);--ink:light-dark(#3a271d,#f3e9dc);--soft:light-dark(#6b4a35,#d8c2a8);--card:light-dark(#fbf5ec,#2a1c14);--wine:light-dark(#8b1e2b,#d24a5a);--dark:#2b1c14}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Nunito Sans",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+.script{font-family:"Kaushan Script",cursive;font-weight:400}
+nav{background:var(--dark);color:#f3e9dc}
+nav .wrap{display:flex;align-items:center;gap:20px;flex-wrap:wrap;padding-block:14px}
+nav .logo{font-size:28px;text-decoration:none;margin-right:auto;line-height:1}
+nav .logo b{color:#e0606f;font-weight:400}
+nav .links{display:flex;gap:18px;flex-wrap:wrap}
+nav .links a{text-decoration:none;opacity:.85}
+nav .links a:hover{opacity:1;text-decoration:underline}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:999px;background:#8b1e2b;color:#fff;font-weight:800;text-decoration:none;border:0;font:inherit;font-weight:800;cursor:pointer}
+.btn:hover{background:#a4283a}
+.btn:focus-visible,.ghost:focus-visible{outline:3px solid #e0b07a;outline-offset:3px}
+.ghost{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border-radius:999px;border:2px solid #e0cdb4;background:none;color:#f3e9dc;font:inherit;font-weight:600;cursor:pointer}
+.hero{background:var(--dark);color:#f3e9dc;padding:24px 0 56px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:40px;align-items:center}
+.hero h1{font-size:clamp(40px,6vw,64px);line-height:1.05;margin:0 0 16px}
+.hero p.lead{font-size:18px;color:#e0cdb4;max-width:34ch;margin:0 0 20px}
+.notes{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 28px;padding:0;list-style:none}
+.notes li{border:1px solid #6b4a35;border-radius:999px;padding:6px 14px;font-size:14px;color:#e0cdb4}
+.acts{display:flex;gap:12px;flex-wrap:wrap}
+.stage .cpm>div{grid-template-columns:minmax(0,1fr)!important;padding:0!important;background:none!important;gap:0!important}
+.stage .cpm [role=radiogroup]{display:none!important}
+.cafe{padding:64px 0}
+.cafe .wrap{display:grid;grid-template-columns:minmax(0,0.8fr) minmax(0,1.2fr);gap:48px;align-items:center}
+.cafe img{width:100%;border-radius:24px;display:block}
+.cafe h2,.visit h2{font-size:clamp(32px,4vw,46px);line-height:1.05;margin:0 0 14px}
+.cafe p{color:var(--soft);max-width:60ch}
+.figs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:24px}
+.figs div{background:var(--card);border-radius:18px;padding:18px}
+.figs b{display:block;font-size:30px;line-height:1.1;color:var(--wine)}
+.figs span{font-size:14px;color:var(--soft)}
+.visit{background:#8b1e2b;color:#fff;padding:56px 0}
+.visit .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+.visit dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 20px;margin:0;font-size:17px}
+.visit dt{opacity:.75}.visit dd{margin:0;font-weight:600}
+.visit img{width:100%;max-height:420px;object-fit:cover;border-radius:24px;display:block}
+footer{background:var(--dark);color:#cdb79c;padding:28px 0;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:820px){.hero .wrap,.cafe .wrap,.visit .wrap{grid-template-columns:minmax(0,1fr)}.hero{padding-top:8px}.stage{order:-1}nav .links{display:none}}
+
+:root{--gold:#c9a26b;--grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");--beans:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cg fill='none' stroke='%23c9a26b' stroke-opacity='.13' stroke-width='1.4'%3E%3Cg transform='translate(32 34) rotate(-30)'%3E%3Cellipse rx='11' ry='16'/%3E%3Cpath d='M0-15c-7 9 7 19 0 30'/%3E%3C/g%3E%3Cg transform='translate(102 96) rotate(38)'%3E%3Cellipse rx='11' ry='16'/%3E%3Cpath d='M0-15c-7 9 7 19 0 30'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E")}
+body::after{content:"";position:fixed;inset:0;background:var(--grain);opacity:.16;mix-blend-mode:multiply;pointer-events:none;z-index:50}
+nav{border-bottom:1px solid rgba(201,162,107,.35);background:#22160f}
+nav .logo b{color:#e8c18a}
+.hero{position:relative;overflow:hidden;background:radial-gradient(60% 70% at 75% 45%,#4a2f1f 0%,transparent 70%),var(--beans),#22160f;padding:40px 0 72px}
+.hero .wrap{position:relative;z-index:1}
+.hero .tag{color:var(--gold);font-size:15px;margin:0 0 6px;display:flex;align-items:center;gap:10px}
+.hero .tag::before{content:"";width:36px;height:1px;background:var(--gold)}
+.hero h1{color:#f6ead8;text-shadow:0 2px 30px rgba(0,0,0,.4)}
+.notes li{border-color:rgba(201,162,107,.45);color:#e8d3b5;background:rgba(255,255,255,.03)}
+.btn{background:linear-gradient(180deg,#9c2433,#7a1824);box-shadow:inset 0 1px 0 rgba(255,255,255,.18),0 10px 24px -10px rgba(0,0,0,.6)}
+.ghost{border-color:var(--gold);color:#f0dcbc}
+.stage{position:relative}
+.stage .cpm{border-radius:30px;padding:6px;background:linear-gradient(140deg,#e8c18a,#7a5a36 40%,#c9a26b 70%,#5a3d24);box-shadow:0 40px 80px -30px rgba(0,0,0,.8)}
+.bean{position:absolute;pointer-events:none;filter:drop-shadow(0 12px 14px rgba(0,0,0,.45))}
+.grao{position:relative;background:#1a110b;color:#f3e9dc;padding:0;overflow:hidden}
+.grao .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0;align-items:stretch;padding:0;max-width:none}
+.grao img{width:100%;height:100%;min-height:420px;object-fit:cover;display:block}
+.grao .txt{padding:56px clamp(20px,5vw,72px);display:flex;flex-direction:column;justify-content:center;background:var(--beans),radial-gradient(80% 80% at 0% 50%,#3a2518,#1a110b)}
+.grao h2{font-size:clamp(32px,4vw,46px);line-height:1.05;margin:0 0 14px;color:#f6ead8}
+.grao p{color:#d8c2a8;max-width:52ch;margin:0 0 22px}
+.steps{display:grid;gap:14px;margin:0;padding:0;list-style:none}
+.steps li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;align-items:center;border-top:1px solid rgba(201,162,107,.25);padding-top:14px}
+.steps svg{width:44px;height:44px}
+.steps b{display:block;color:var(--gold);font-size:17px}
+.steps span{font-size:15px;color:#cdb79c}
+.cafe{background:linear-gradient(180deg,#f6ecdf,#efe1cf);color:#3a271d;position:relative}
+.cafe img{box-shadow:0 30px 60px -30px rgba(58,39,29,.6);outline:1px solid rgba(201,162,107,.6);outline-offset:8px}
+.figs div{background:#fffaf2;border:1px solid rgba(201,162,107,.45);box-shadow:0 1px 0 #fff inset}
+.figs b{color:#8b1e2b}
+.cafe p,.figs span{color:#6b4a35}
+.visit{background:radial-gradient(70% 90% at 20% 30%,#9c2433,#6e1520)}
+.visit img{outline:1px solid rgba(232,193,138,.6);outline-offset:8px}
+footer{border-top:1px solid rgba(201,162,107,.3);background:#1a110b}
+@media(max-width:820px){.grao .wrap{grid-template-columns:minmax(0,1fr)}.grao img{min-height:300px;max-height:420px}.bean{display:none}}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="logo script" href="#topo">Delícias da <b>Vó Cila</b></a>
+  <div class="links"><a href="#expresso">Expresso</a><a href="#grao">O grão</a><a href="#cafe">Nosso café</a><a href="#visite">Visite</a></div>
+  <a class="btn" href="https://astonishing-daffodil-29dd7f.netlify.app/pedido.html" target="_blank" rel="noopener">Fazer pedido</a>
+</div></nav>
+
+<header class="hero" id="expresso">
+  <svg class="bean" style="width:64px;left:38%;top:10%;transform:rotate(-24deg)" viewBox="-30 -40 60 80" aria-hidden="true"><ellipse rx="26" ry="36" fill="#4e2c18"/><ellipse cx="-7" cy="-10" rx="15" ry="20" fill="#8a5a34" opacity=".55"/><ellipse rx="26" ry="36" fill="none" stroke="#2a170c" stroke-width="2"/><path d="M2-34c-14 18 12 40-2 68" fill="none" stroke="#1e0f07" stroke-width="5" stroke-linecap="round"/><path d="M-6-28c-6 10-8 22-6 30" fill="none" stroke="#c9905c" stroke-opacity=".35" stroke-width="2.5" stroke-linecap="round"/></svg>
+  <svg class="bean" style="width:52px;left:4%;bottom:6%;transform:rotate(30deg)" viewBox="-30 -40 60 80" aria-hidden="true"><ellipse rx="26" ry="36" fill="#4e2c18"/><ellipse cx="-7" cy="-10" rx="15" ry="20" fill="#8a5a34" opacity=".55"/><ellipse rx="26" ry="36" fill="none" stroke="#2a170c" stroke-width="2"/><path d="M2-34c-14 18 12 40-2 68" fill="none" stroke="#1e0f07" stroke-width="5" stroke-linecap="round"/><path d="M-6-28c-6 10-8 22-6 30" fill="none" stroke="#c9905c" stroke-opacity=".35" stroke-width="2.5" stroke-linecap="round"/></svg>
+  <svg class="bean" style="width:90px;right:2%;bottom:3%;transform:rotate(62deg);z-index:2" viewBox="-30 -40 60 80" aria-hidden="true"><ellipse rx="26" ry="36" fill="#4e2c18"/><ellipse cx="-7" cy="-10" rx="15" ry="20" fill="#8a5a34" opacity=".55"/><ellipse rx="26" ry="36" fill="none" stroke="#2a170c" stroke-width="2"/><path d="M2-34c-14 18 12 40-2 68" fill="none" stroke="#1e0f07" stroke-width="5" stroke-linecap="round"/><path d="M-6-28c-6 10-8 22-6 30" fill="none" stroke="#c9905c" stroke-opacity=".35" stroke-width="2.5" stroke-linecap="round"/></svg>
+  <svg class="bean" style="width:40px;left:40%;bottom:12%;transform:rotate(-70deg);opacity:.8" viewBox="-30 -40 60 80" aria-hidden="true"><ellipse rx="26" ry="36" fill="#4e2c18"/><ellipse cx="-7" cy="-10" rx="15" ry="20" fill="#8a5a34" opacity=".55"/><ellipse rx="26" ry="36" fill="none" stroke="#2a170c" stroke-width="2"/><path d="M2-34c-14 18 12 40-2 68" fill="none" stroke="#1e0f07" stroke-width="5" stroke-linecap="round"/><path d="M-6-28c-6 10-8 22-6 30" fill="none" stroke="#c9905c" stroke-opacity=".35" stroke-width="2.5" stroke-linecap="round"/></svg>
+<div class="wrap" id="topo">
+  <div>
+    <p class="tag">Café especial de Carmo de Minas</p>
+    <h1 class="script">Expresso Vó Cila</h1>
+    <p class="lead">Dose curta e intensa do nosso café especial, com crema dourada. Tirado na hora, do jeito da vó.</p>
+    <ul class="notes"><li>30 ml</li><li>Bourbon Amarelo 88</li><li>Nêspera e caramelo</li></ul>
+    <div class="acts">
+      <a class="btn" href="https://astonishing-daffodil-29dd7f.netlify.app/pedido.html" target="_blank" rel="noopener">Pedir agora</a>
+      <button class="ghost" id="again" type="button">Servir de novo</button>
+    </div>
+  </div>
+  <div class="stage"><div id="cup" class="cpm"></div></div>
+</div></header>
+
+
+<section class="grao" id="grao"><div class="wrap">
+  <img src="assets/beans.jpg" alt="Grãos de café torrados com a frase Você merece o café especial Vó Cila">
+  <div class="txt">
+    <h2 class="script">Do grão à xícara</h2>
+    <p>Cada dose começa num grão escolhido a dedo. Torra média, moagem na hora e extração curta, pra crema sair dourada e o doce do Bourbon Amarelo aparecer.</p>
+    <ul class="steps">
+      <li><svg viewBox="0 0 44 44" fill="none" stroke="#c9a26b" stroke-width="1.6" aria-hidden="true"><circle cx="22" cy="22" r="20.5" stroke-opacity=".5"/><g transform="translate(22 22) rotate(-30)"><ellipse rx="6" ry="9"/><path d="M0-8c-4 5 4 11 0 16"/></g></svg><div><b>Grão selecionado</b><span>100% Arábica, 88 pontos</span></div></li>
+      <li><svg viewBox="0 0 44 44" fill="none" stroke="#c9a26b" stroke-width="1.6" aria-hidden="true"><circle cx="22" cy="22" r="20.5" stroke-opacity=".5"/><path d="M14 26c2-6 6-10 8-10s6 4 8 10"/><path d="M22 16v-4M17 18l-2-3M27 18l2-3"/></svg><div><b>Torra média</b><span>Realça nêspera e caramelo</span></div></li>
+      <li><svg viewBox="0 0 44 44" fill="none" stroke="#c9a26b" stroke-width="1.6" aria-hidden="true"><circle cx="22" cy="22" r="20.5" stroke-opacity=".5"/><path d="M14 18h14v6a7 7 0 0 1-14 0z"/><path d="M28 20h2a3 3 0 0 1 0 6h-2M12 32h20"/></svg><div><b>Extração na hora</b><span>30 ml com crema dourada</span></div></li>
+    </ul>
+  </div>
+</div></section>
+
+<section class="cafe" id="cafe"><div class="wrap">
+  <img src="assets/bag.jpg" alt="Pacote do Café Especial Vó Cila, Bourbon Amarelo 88, ao lado de uma xícara">
+  <div>
+    <h2 class="script">O café por trás da xícara</h2>
+    <p>O expresso da casa sai do nosso próprio café especial: grãos 100% Arábica da variedade Bourbon Amarelo, de Carmo de Minas, no sul de Minas. Doce, encorpado e com final de caramelo. Também vendemos o pacote de 250 g para levar pra casa.</p>
+    <div class="figs">
+      <div><b>88</b><span>pontos de qualidade</span></div>
+      <div><b>100%</b><span>Arábica</span></div>
+      <div><b>250 g</b><span>pacote para levar</span></div>
+      <div><b>Carmo de Minas</b><span>origem, MG</span></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="visit" id="visite"><div class="wrap">
+  <div>
+    <h2 class="script">Venha tomar um com a gente</h2>
+    <dl>
+      <dt>Endereço</dt><dd>R. Minas Gerais, 750 - Centro, Divinópolis - MG</dd>
+      <dt>Horário</dt><dd>Fecha às 18:00</dd>
+      <dt>Telefone</dt><dd><a href="tel:+5537999296240">(37) 99929-6240</a></dd>
+      <dt>No Google</dt><dd>5.015 avaliações</dd>
+      <dt>Preço</dt><dd>R$ 1 a 20 por pessoa</dd>
+    </dl>
+  </div>
+  <img src="assets/loja.jpg" alt="Balcão da Vó Cila com café coado, pão de queijo e boné da marca">
+</div></section>
+
+<footer><div class="wrap"><span class="script" style="font-size:20px;color:#f3e9dc">Sabor que atravessa gerações</span><span>Vó Cila · Divinópolis - MG</span></div></footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/react/18.3.1/umd/react.production.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/react-dom/18.3.1/umd/react-dom.production.min.js"></script>
+<script src="js/coffee-pour-menu.js"></script>
+<script>
+{
+const items=[{id:"espresso",name:"Expresso Vó Cila",subtitle:"30 ml · Bourbon Amarelo 88",description:"dose curta e intensa do café especial Vó Cila, com crema dourada",vessel:"demitasse",layers:[{type:"espresso",amount:0.72}],crema:true}];
+const root=ReactDOM.createRoot(document.getElementById("cup"));
+let n=0;
+const draw=()=>root.render(React.createElement(window.CoffeePourMenu,{key:n++,items,defaultValue:"espresso"}));
+draw();
+document.getElementById("again").addEventListener("click",draw);
+}
+</script>
+</body>
+</html>
